@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureChat Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-window">
+        <div id="home-screen" class="screen">
+            <header class="home-header">
+                <div class="user-badge">
+                    <span>Tu ID Personal</span>
+                    <h1 id="my-generated-id">#--</h1>
+                </div>
+            </header>
+
+            <div class="selection-cards">
+                <div class="card" id="card-private">
+                    <i class="fas fa-user-lock"></i>
+                    <h3>Privado</h3>
+                    <p>Chat 1 a 1</p>
+                </div>
+                <div class="card" id="card-join-group">
+                    <i class="fas fa-sign-in-alt"></i>
+                    <h3>Unirse</h3>
+                    <p>Grupo existente</p>
+                </div>
+                <div class="card" id="card-create-group">
+                    <i class="fas fa-plus-circle"></i>
+                    <h3>Crear</h3>
+                    <p>Nuevo Grupo</p>
+                </div>
+            </div>
+
+            <div id="input-container" class="input-container hidden">
+                <h4 id="input-instruction">INSTRUCCIÓN</h4>
+                <input type="text" id="target-id" placeholder="...">
+                <button id="btn-start" class="btn-primary">CONTINUAR</button>
+            </div>
+        </div>
+
+        <div id="chat-screen" class="screen hidden">
+            <nav class="chat-nav">
+                <button id="btn-back" class="back-btn"><i class="fas fa-chevron-left"></i></button>
+                <div class="chat-info">
+                    <h2 id="chat-title">Cargando...</h2>
+                </div>
+            </nav>
+
+            <div id="admin-panel" class="hidden">
+                <div class="admin-header">Solicitudes de acceso:</div>
+                <div id="requests-list"></div>
+            </div>
+
+            <div id="mensajes-box" class="chat-body"></div>
+
+            <div class="chat-footer">
+                <input type="text" id="input-mensaje" placeholder="Escribe un mensaje..." autocomplete="off">
+                <button id="btn-enviar"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
